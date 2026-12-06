@@ -9,10 +9,6 @@ Personal website: <a href="https://blog.vince-g.xyz"
   <h1 align="center"> 
       <img src="https://readme-typing-svg.herokuapp.com/?lines=Coding%20for%20fun!&center=true&size=20"> 
   </h1>
-  
-  <div align="center">
-    <img src="./images/head-evade.gif" />
-  </div>
 </p>
 
 ```ts
@@ -23,12 +19,16 @@ Personal website: <a href="https://blog.vince-g.xyz"
   }
 ```
 
-  <!-- Gif -->
-  <div align="center">
-    <img alt-"html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="html">
-    <img alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="css">
-    <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="vscode">
-  </div>
+<!-- Gif -->
+<div align="center">
+  <img alt-"html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="html">
+  <img alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="css">
+  <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="vscode">
+</div>
+
+<div align="center">
+  <img src="./images/head-evade.gif" />
+</div>
 
 ### OS
 
