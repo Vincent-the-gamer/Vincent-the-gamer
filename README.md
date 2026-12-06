@@ -1,7 +1,6 @@
 <p align="center">
   <img width="1920" height="1080" alt="62334C2B9ED1D7DC0578F03904A8849D_waifu2x_art_scale" src="https://github.com/user-attachments/assets/5b7b3507-0304-42a0-b998-ec37a303a347" />
   <h2 align="center">Vincent</h2>
-  <p align="center">:clap: Coding for fun ^_^ :clap:</p>
   <p align="center">
 Personal website: <a href="https://blog.vince-g.xyz" 
               target="_blank">Click Here</a>
@@ -10,21 +9,26 @@ Personal website: <a href="https://blog.vince-g.xyz"
   <h1 align="center"> 
       <img src="https://readme-typing-svg.herokuapp.com/?lines=Coding%20for%20fun!&center=true&size=20"> 
   </h1>
-  <!-- Gif -->
-  <div align="center">
-    <img alt-"html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="html">
-    <img alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="css">
-    <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="vscode">
-    <img alt="javascript" src="https://media3.giphy.com/media/ln7z2eWriiQAllfVcn/200w.webp" width="100" title="javascript">
-    <img alt="sublime" src="https://media.giphy.com/media/jnDKffgCfGYOp6cMTK/giphy.gif" width="100" title="sublime">
-    <img alt="github" src="https://i.giphy.com/media/KzJkzjggfGN5Py6nkT/200.webp" width="100" title="github">
-    <img alt="node" src="https://media.giphy.com/media/kdFc8fubgS31b8DsVu/giphy.gif" width="85" title="node">
-  </div>
   
   <div align="center">
     <img src="./images/head-evade.gif" />
   </div>
 </p>
+
+```ts
+  const Vincent = {
+      role: "Software Engineer",
+      lang: ['TypeScript', 'JavaScript', 'Rust', 'Python'],
+      hobby: ['AI', 'Gaming', 'Foods', 'Coffee']
+  }
+```
+
+  <!-- Gif -->
+  <div align="center">
+    <img alt-"html5" src="https://media.giphy.com/media/XAxylRMCdpbEWUAvr8/giphy.gif" width="100" title="html">
+    <img alt="css" src="https://media.giphy.com/media/fsEaZldNC8A1PJ3mwp/giphy.gif" width="100" title="css">
+    <img alt="VSCode" src="https://i.giphy.com/media/IdyAQJVN2kVPNUrojM/200.webp" width="100" title="vscode">
+  </div>
 
 ### OS
 
