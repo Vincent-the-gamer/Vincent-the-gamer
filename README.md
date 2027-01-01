@@ -23,38 +23,7 @@ Personal website: <a href="https://blog.vince-g.xyz"
   <img src="./images/head-evade.gif" />
 </div>
 
-### OS
-
 ![OS](https://skillicons.dev/icons?i=apple,windows,arch,nix)
-
-### Skills
-
-#### Languages/Frameworks
-
-![Languages/Frameworks](https://skillicons.dev/icons?i=rust,python,java,typescript,react,vue,svelte,vite,vitest,yew,tauri,electron)
-
-#### Tech Stacks
-
-![Tech Stacks](https://skillicons.dev/icons?i=postgres,mysql,sqlite,mongodb,redis,elasticsearch,nginx,linux,nodejs,pnpm,docker,kubernetes,githubactions,git,github,gitlab,postman,cloudflare,bash)
-
-#### Editor/IDE
-
-![Tech Stacks](https://skillicons.dev/icons?i=vscode,idea,pycharm)
-
-#### Others
-
-![OpenAI](https://img.shields.io/badge/-GPTs-412991?style=for-the-badge&logo=openai&logoColor=white")
-![Discord](https://img.shields.io/badge/-Discord-0052CC?style=for-the-badge&logo=discord&logoColor=white")
-![Suno AI](https://img.shields.io/badge/Suno%20AI-D5008A?style=for-the-badge&logo=suno&logoColor=white)
-
-### Gaming
-
-![Playstation 3](https://img.shields.io/badge/Playstation%203-003791?style=for-the-badge&logo=playstation-3&logoColor=white)
-![Playstation 4](https://img.shields.io/badge/Playstation%204-003791?style=for-the-badge&logo=playstation-4&logoColor=white)
-![Playstation 5](https://img.shields.io/badge/Playstation%205-003791?style=for-the-badge&logo=playstation-5&logoColor=white)
-![Switch](https://img.shields.io/badge/Switch-E60012?style=for-the-badge&logo=nintendo-switch&logoColor=white)
-![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)
-![Steam Deck](https://img.shields.io/badge/Steam%20Deck-000000?style=for-the-badge&logo=steamdeck&logoColor=white)
 
 ![img](./profile-3d-contrib/profile-south-season-animate.svg)
 
